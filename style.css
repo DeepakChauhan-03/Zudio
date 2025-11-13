@@ -1,0 +1,292 @@
+@font-face {
+    font-family:Zudio ;
+    src: url(jost_n7.921dc18c13fa0b0c94c5e2517ffe06139c3615a3.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Zudio;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    width: 100vw;
+    overflow: hidden;
+}
+.section1{
+    height: 110vh;
+    width: 100vw;
+    background: red;
+    background-image: url(https://www.zudio.com/cdn/shop/files/1_7a723f4a-bb3a-45a7-bf65-ff007ca80e0b_1296x.jpg?v=1756664179);
+    background-position: 0% 26% ;
+    background-size: cover;
+    
+}
+nav{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   position: fixed;
+   
+}
+.leftnav{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+}
+.logo{
+  height: 40px;
+  width: 120px;
+  background:rgba(255, 255, 255, 0.489);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navremain{
+    display: flex;
+    gap: 20px;
+     height: 40px;
+  width: 95%;
+  background:rgba(255, 255, 255, 0.489);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.rightnav{
+  display: flex;
+  gap: 20px;
+  margin-right: 25px;
+}
+.search{
+    height: 40px;
+  width: 110px;
+  background: rgba(255, 255, 255, 0.489);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+}
+.cart{
+    height: 40px;
+  width: 110px;
+  background: rgba(255, 255, 255, 0.489);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content{
+    /* width: 100%; */
+    color: white;
+    /* padding: 100px; */
+    padding-left: 50px;
+    padding-top: 260px;
+    
+}
+.midcontent h1{
+   font-size: 200px;
+   color: rgba(255, 255, 255, 0.79);
+   
+}
+.bottomcontent{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   
+}
+.bottomcontent h1{
+    font-size: 50px;
+    color: rgba(255, 255, 255, 0.753);
+}
+.contentbtn{
+    display: flex;
+    gap: 30px;
+}
+.leftbtn{
+    height: 40px;
+    width: 130px;
+    color: black;
+    background:rgba(255, 255, 255, 0.489);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px ;
+    cursor: pointer;
+    
+}
+.leftbtn:hover{
+    scale: 1.1;
+    background: white;
+}
+.rightbtn{
+    height: 40px;
+    width: 150px;
+    color: black;
+    background: rgba(255, 255, 255, 0.489);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px ;
+    cursor: pointer;
+}
+.rightbtn:hover{
+    scale: 1.1;
+    background: white;
+}
+
+/* Section2 */
+.section2{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+}
+.left2{
+  height: 100%;
+  width: 50%;
+  background-image: url(https://www.rains.com/cdn/shop/files/HP_Rainwear_desk.jpg?crop=region&crop_height=1350&crop_left=0&crop_top=0&crop_width=1080&height=1280&v=1755694881&width=1024);
+  background-position: center;
+  background-size: cover;
+}
+.left2 h1{
+    color: white;
+    font-size: 50px;
+    padding-top: 50%;
+    padding-left: 15px;
+}
+.right2{
+  height: 100%;
+  width: 50%;
+  background-image: url(https://www.rains.com/cdn/shop/files/HP_WinterJackets.jpg?crop=region&crop_height=1350&crop_left=0&crop_top=0&crop_width=1080&height=1280&v=1755694861&width=1024);
+   background-position: center;
+  background-size: cover;
+}
+.right2 h1{
+    color: white;
+    font-size: 50px;
+    padding-top: 50%;
+    padding-left: 15px;
+}
+
+/* Page3 */
+.section3{
+    height: 70vh;
+    width: 100vw;
+    /* background: yellow; */
+    display: flex;
+}
+.left3{
+    height: 100%;
+    width: 33%;
+    /* background: red; */
+    /* background-image: url(https://www.rains.com/cdn/shop/files/1213fc4a-bf38-4ccc-b297-0091c0f70cfe.jpg?crop=region&crop_height=2850&crop_left=2&crop_top=0&crop_width=1897&height=1154&v=1760959597&width=768);
+    background-position: 0% 10%; */
+
+    
+}
+.images{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    
+}
+.left3 img{
+   height: 100%;
+   width: 100%;
+  position: absolute;
+  object-fit: cover;
+} 
+.mid3{
+    height: 100%;
+    width: 33%;
+    background: rgb(0, 60, 255);
+     background-image: url(https://www.rains.com/cdn/shop/files/d38dcf5b-6cab-4e1a-b220-eb571c464cbf_0e8eef14-2761-47ba-965f-b36fe9d5a833.jpg?crop=region&crop_height=1400&crop_left=0&crop_top=0&crop_width=933&height=1152&v=1754468652&width=768);
+
+    background-position:center;
+    background-size: cover;
+    border: 1px solid black;
+}
+.right3{
+    height: 100%;
+    width: 33%;
+    background: rgb(0, 140, 255);
+        background-image: url(https://www.rains.com/cdn/shop/files/65907b5b-d6d8-4a9d-8829-106f2137227b_df25bc23-825f-44af-9741-b1b85afc206b.jpg?v=1760959696&width=1536);
+    background-position: 0% 10%;
+    background-size: cover;
+}
+
+
+
+/* Page4 */
+.section4{
+    height: 100vh;
+    width: 100vw;
+    background:palegreen;
+    background-image: url(https://www.zudio.com/cdn/shop/files/4_eacffe90-e367-4151-a373-0e7ddca20b5e.jpg?v=1756664463);
+    background-size: cover;
+    background-position:0% 30%;
+}
+
+.section5{
+    height: 50vh;
+    width: 100vw;
+
+    display: flex;
+}
+.left5{
+    height: 100%;
+    width: 30%;
+    padding-left: 30px;
+}
+.left5 h1{
+    font-size: 130px;
+    color: rgba(0, 0, 0, 0.877);
+}
+.left5 button:hover{
+cursor: pointer;
+scale: 0.9;
+background: black;
+}
+.left5 button{
+    padding: 12px 14px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.858);
+    color: white;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.right5{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor: pointer;
+}
+.service{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: rgba(0, 0, 0, 0.767);
+}
+.company{
+     display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: rgba(0, 0, 0, 0.767);
+}
+.social{
+     display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: rgba(0, 0, 0, 0.767);
+}
